@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div>
+        <h1>My Portfolio</h1>
+        <p>Student | Beginner Web Developer</p>
+      </div>
+      <button type="button" id="theme-toggle" aria-pressed="false">Switch to dark mode</button>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <img src="https://placehold.co/300x300/243b55/ffffff?text=My+Photo" alt="Placeholder portrait for my portfolio">
+        <p>Hello! I am a student learning web development. I enjoy creating simple and useful websites. I am currently practising HTML and CSS and improving my skills by building small projects.</p>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Basic computer skills</li>
+        <li>Problem solving</li>
+      </ul>
+    </section>
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <article class="card"><h3>Personal Portfolio</h3><p>A webpage to introduce myself and show my work.</p></article>
+        <article class="card"><h3>Study Timetable</h3><p>A simple weekly timetable made with HTML.</p></article>
+        <article class="card"><h3>Recipe Page</h3><p>A small page with ingredients and cooking steps.</p></article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required aria-describedby="email-error">
+        <p id="email-error" class="form-message error" role="alert" hidden></p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="form-success" class="form-message success" role="status" hidden>Thanks! Your message is ready to be sent.</p>
+      </form>
+    </section>
+  </main>
+  <footer><p>© 2026 My Portfolio</p></footer>
+  <button type="button" id="back-to-top" aria-label="Back to top" hidden>Back to top ↑</button>
+</body>
+</html>
